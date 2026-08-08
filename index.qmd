@@ -63,4 +63,5 @@ format:
 
 ## ImaGE sampel
 
-![alt](link)
+
+![alt](img/riides_vs_tempreture.png)
